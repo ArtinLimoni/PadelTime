@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PadelTime — Rezervo fushën tënde të padelit</title>
+  <meta name="description" content="PadelTime: rezervo fusha padeli online, shiko çmimet, oraret dhe turnetë. Luaj më shumë, prit më pak.">
+  <meta name="keywords" content="padel, fusha padeli, rezervim, PadelTime, sport">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="PadelTime — Rezervo fushën tënde të padelit">
+  <meta property="og:description" content="PadelTime: rezervo fusha padeli online, shiko çmimet, oraret dhe turnetë. Luaj më shumë, prit më pak.">
+  <meta property="og:image" content="images/padellogo.png">
+  <link rel="icon" href="images/padellogo.png">
+  <link rel="apple-touch-icon" href="images/padellogo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <nav class="nav" aria-label="Navigimi kryesor">
+        <a class="brand" href="index.html" aria-label="PadelTime — Kryefaqja">
+          <img class="brand__logo" src="images/padellogo.png" alt="" width="40" height="40">
+          <span class="wordmark wordmark--nav"><span class="wordmark__a">PADEL</span><span class="wordmark__b">TIME</span></span>
+        </a>
+        <ul class="nav__links">
+          <li><a class="nav__link is-active" href="index.html" aria-current="page">Kryefaqja</a></li>
+          <li><a class="nav__link" href="fushat.html">Fushat</a></li>
+          <li><a class="nav__link" href="cmimet.html">Çmimet</a></li>
+          <li><a class="nav__link" href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a class="nav__cta" href="rezervo.html">Rezervo tani <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+          <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Hap menunë">
+            <svg class="icon icon--5 icon-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg><svg class="icon icon--5 icon-close" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </nav>
+      <div id="mobile-menu" class="mobile-menu" hidden>
+        <ul class="mobile-menu__list">
+          <li><a class="mobile-menu__link is-active" href="index.html" aria-current="page">Kryefaqja<span class="mobile-menu__num">01</span></a></li>
+          <li><a class="mobile-menu__link" href="fushat.html">Fushat<span class="mobile-menu__num">02</span></a></li>
+          <li><a class="mobile-menu__link" href="cmimet.html">Çmimet<span class="mobile-menu__num">03</span></a></li>
+          <li><a class="mobile-menu__link" href="kontakt.html">Kontakt<span class="mobile-menu__num">04</span></a></li>
+        </ul>
+        <div class="mobile-menu__cta-wrap">
+          <a class="mobile-menu__cta" href="rezervo.html">Rezervo tani <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-heading">
+        <img class="hero__img" src="images/mainimg.png" alt="Fushë padeli e brendshme me mure xhami dhe bar artificial blu nën ndriçim profesional">
+        <div class="hero__overlay"></div>
+        <div class="hero__ball animate-ball" aria-hidden="true"></div>
+        <div class="hero__inner">
+          <h1 id="hero-heading" class="hero__title animate-rise delay-120">Fusha është <span>gati</span>. Por ti a je?</h1>
+          <p class="hero__lead animate-rise delay-240">Rezervo një fushë padeli në më pak se një minutë — zgjidh ditën, orën dhe ftoji shokët.</p>
+          <div class="hero__actions animate-rise delay-360">
+            <a class="btn" href="rezervo.html">Rezervo fushën</a>
+            <a class="hero__link" href="fushat.html">Shiko fushat →</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="live-clock" class="clock-bar" aria-labelledby="clock-heading">
+        <h2 id="clock-heading" class="sr-only">Ora e tanishme</h2>
+        <p>Sot është <strong id="clock-date"></strong> · ora <time id="clock-time"></time> · Fushat hapen në 08:00</p>
+      </section>
+
+      <section class="home-courts" aria-labelledby="courts-heading">
+        <div class="home-courts__side">
+          <div class="home-courts__sticky">
+            <p class="eyebrow">Fushat tona</p>
+            <h2 id="courts-heading" class="home-courts__title">Tre fusha, tre karaktere</h2>
+            <p class="home-courts__text">Nga xhami panoramik deri te loja nën qiell të hapur me pamje nga malet — çdo fushë ka ritmin e vet. Zgjidh atë që i shkon ndeshjes tënde.</p>
+          </div>
+        </div>
+        <ul class="court-rows">
+          <li>
+            <a class="court-row" href="fusha.html?fusha=fusha-panoramike">
+              <div class="thumb"><img class="zoom" src="images/fusha1.png" alt="Fusha Panoramike — fushë padeli e brendshme me bar artificial blu" loading="lazy"></div>
+              <div class="court-row__body">
+                <div>
+                  <p class="eyebrow eyebrow--25">E brendshme</p>
+                  <h3 class="court-row__name">Fusha Panoramike</h3>
+                  <p class="court-row__short">Muret prej xhami pa kolona — shikueshmëri e plotë për lojtarët dhe publikun.</p>
+                </div>
+                <div class="court-row__foot">
+                  <span class="court-row__price">nga <strong>€24</strong>/orë</span>
+                  <span class="court-row__more">Detajet →</span>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a class="court-row" href="fusha.html?fusha=fusha-arena">
+              <div class="thumb"><img class="zoom" src="images/mainimg.png" alt="Fusha Arena — fushë padeli e brendshme me bar artificial me rërë" loading="lazy"></div>
+              <div class="court-row__body">
+                <div>
+                  <p class="eyebrow eyebrow--25">E brendshme</p>
+                  <h3 class="court-row__name">Fusha Arena</h3>
+                  <p class="court-row__short">Fusha jonë kryesore për ndeshje të shpejta dhe turne në mbrëmje.</p>
+                </div>
+                <div class="court-row__foot">
+                  <span class="court-row__price">nga <strong>€20</strong>/orë</span>
+                  <span class="court-row__more">Detajet →</span>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a class="court-row" href="fusha.html?fusha=fusha-perendimi">
+              <div class="thumb"><img class="zoom" src="images/fusha2.png" alt="Fusha Perëndimi — fushë padeli e jashtme me bar artificial blu" loading="lazy"></div>
+              <div class="court-row__body">
+                <div>
+                  <p class="eyebrow eyebrow--25">E jashtme</p>
+                  <h3 class="court-row__name">Fusha Perëndimi</h3>
+                  <p class="court-row__short">Lojë në ajër të pastër, me pamje nga malet dhe perëndimin e diellit.</p>
+                </div>
+                <div class="court-row__foot">
+                  <span class="court-row__price">nga <strong>€16</strong>/orë</span>
+                  <span class="court-row__more">Detajet →</span>
+                </div>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="steps" aria-labelledby="steps-heading">
+        <div class="steps__inner">
+          <h2 id="steps-heading" class="steps__title">Nga telefoni në fushë, në tre hapa</h2>
+          <ol class="steps__list">
+          <li>
+            <span class="steps__num">01</span>
+            <h3 class="steps__item-title">Zgjidh fushën</h3>
+            <p class="steps__item-text">Panoramike, Arena apo Perëndimi — secila me karakterin e vet.</p>
+          </li>
+          <li>
+            <span class="steps__num">02</span>
+            <h3 class="steps__item-title">Cakto orarin</h3>
+            <p class="steps__item-text">Shiko oraret e lira dhe zgjidh 60, 90 ose 120 minuta.</p>
+          </li>
+          <li>
+            <span class="steps__num">03</span>
+            <h3 class="steps__item-title">Konfirmo dhe luaj</h3>
+            <p class="steps__item-text">Merr kodin e rezervimit menjëherë, ftoji shokët dhe hyr në fushë.</p>
+          </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="home-prices" aria-labelledby="prices-heading">
+        <div class="home-prices__inner">
+          <div class="home-prices__img">
+            <img src="images/racket.png" alt="Raketa padeli dhe topa jeshilë të vendosur pranë rrjetës së fushës" loading="lazy">
+          </div>
+          <div class="home-prices__body">
+            <p class="eyebrow" style="color: var(--accent)">Çmimet</p>
+            <h2 id="prices-heading" class="home-prices__title">Paguaj për orën, jo për abonimin</h2>
+            <ul class="price-list">
+          <li><span>Mëngjes (08:00–16:00)</span><span class="price-list__value">€16<small>/orë</small></span></li>
+          <li><span>Mbrëmje (16:00–23:00)</span><span class="price-list__value">€22<small>/orë</small></span></li>
+          <li><span>Fundjavë</span><span class="price-list__value">€24<small>/orë</small></span></li>
+          <li><span>Qira raketash</span><span class="price-list__value">€3<small>/orë</small></span></li>
+            </ul>
+            <a class="link-accent" href="cmimet.html">Të gjitha çmimet →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-cta" aria-labelledby="cta-heading">
+        <div>
+          <h2 id="cta-heading" class="home-cta__title">Rrjeta të pret.</h2>
+          <p class="home-cta__text">Oraret e mbrëmjes mbushen shpejt — zër vendin tënd sot.</p>
+        </div>
+        <a class="btn btn--dark-hover" href="rezervo.html">Rezervo fushën</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__grid">
+          <div class="site-footer__brand">
+            <span class="wordmark wordmark--light wordmark--footer"><span class="wordmark__a">PADEL</span><span class="wordmark__b">TIME</span></span>
+            <p class="site-footer__tagline">Luaj më shumë, prit më pak.</p>
+          </div>
+          <div class="site-footer__cols">
+            <div>
+              <h2 class="site-footer__title">Navigimi</h2>
+              <ul class="site-footer__links">
+              <li><a class="site-footer__link" href="index.html">Kryefaqja</a></li>
+              <li><a class="site-footer__link" href="fushat.html">Fushat</a></li>
+              <li><a class="site-footer__link" href="cmimet.html">Çmimet</a></li>
+              <li><a class="site-footer__link" href="kontakt.html">Kontakt</a></li>
+                <li><a class="site-footer__link site-footer__link--strong" href="rezervo.html">Rezervo tani →</a></li>
+              </ul>
+            </div>
+            <div>
+              <h2 class="site-footer__title">Orari</h2>
+              <p class="site-footer__text">E hënë–E diel</p>
+              <p class="site-footer__hours">08:00–23:00</p>
+            </div>
+            <div>
+              <h2 class="site-footer__title">Kontakt</h2>
+              <ul class="site-footer__contact">
+                <li>+383 45 428 418</li>
+                <li>info@padeltime.com</li>
+                <li>Prishtinë</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <p>© 2026 PadelTime. Projekt studentor.</p>
+          <span class="site-footer__badge"><span class="site-footer__dot" aria-hidden="true"></span> 2 kundër 2 · 4 lojtarë · 1 fushë</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/vendor/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
