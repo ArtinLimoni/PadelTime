@@ -316,6 +316,7 @@ Kontributet dhe sugjerimet për përmirësimin e projektit janë të mirëseardh
 - **Contributors:**
   - [artiahmeti](https://github.com/artiahmeti)
   - [arlind5](https://github.com/arlind5)
+  - [ndritosmani](https://github.com/ndritosmani)
 Për të kontribuar:
 
 1. Bëj Fork repository-n.
