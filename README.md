@@ -2,7 +2,7 @@
 <div align="center">
 
 # <img src="padeltime-html/images/padellogo.png" width="100" align="absmiddle" alt="PadelTime Logo" /> $\Huge\textsf{\textbf{PADEL}\color{#2F81F7}\textbf{TIME}}$
-<br>
+
 </div>
 
 
