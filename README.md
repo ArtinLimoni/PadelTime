@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36853279/README.md)
 <div align="center">
 
   <img src="padeltime-html/images/padellogo.png" alt="PadelTime Logo" width="180" />
