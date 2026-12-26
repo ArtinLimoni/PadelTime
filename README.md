@@ -103,7 +103,6 @@ Të dy versionet përdorin asetet vizuale të PadelTime, ndërsa secili ka struk
 - **Pyetje të shpeshta (FAQ)** — informacione ndihmëse për lojtarët.
 - **Dizajn responsive** — organizim i ndërfaqes për madhësi të ndryshme të ekranit.
 
-> **Shënim për gjendjen e skedarëve:** Në ZIP-in aktual, `llogaria.html` dhe `rezervo.html` janë skedarë bosh. Për këtë arsye, logjika JavaScript e llogarisë dhe rezervimit është e pranishme në projekt, por faqet përkatëse nuk janë të kompletuara në këtë kopje.
 
 ### Versioni React
 
@@ -113,7 +112,6 @@ Të dy versionet përdorin asetet vizuale të PadelTime, ndërsa secili ka struk
 - Renditja e fushave sipas çmimit, nga më i ulëti te më i larti dhe anasjelltas.
 - Komponentë të ndarë për navigimin, kartelat, etiketat e çmimeve dhe footer-in.
 
-> Versioni React në këtë ZIP paraqet faqen e fushave. Funksionalitetet e autentikimit dhe rezervimit të versionit HTML nuk janë implementuar në versionin React.
 
 ## 🏟️ Fushat dhe çmimet
 
