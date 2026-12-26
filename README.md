@@ -1,9 +1,11 @@
 <div align="center">
 
-<p align="center">
-  <img src="padeltime-html/images/padellogo.png" alt="PadelTime Logo" width="180" />
-  <strong>PADEL TIME</strong>
-</p>
+<h1 align="center">
+  <img src="padeltime-html/images/padellogo.png" alt="PadelTime Logo" width="100" />
+  PADEL TIME
+</h1>
+
+<hr />
 
   ### Luaj më shumë. Prit më pak.
 
