@@ -1,12 +1,9 @@
 <div align="center">
 
-<div align="center">
-
-<img src="padeltime-html/images/padellogo.png" width="100" align="middle" alt="PadelTime Logo" /> $\Huge\textsf{\textbf{PADEL}\color{#2F81F7}\textbf{TIME}}$
-
-</div>
-
-<hr />
+<h1 align="center">
+  <img src="padeltime-html/images/padellogo.png" width="100" align="middle" alt="PadelTime Logo" />
+  PADEL<a href="#">TIME</a>
+</h1>
 
 
   ### Luaj më shumë. Prit më pak.
