@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rezervo fushën — PadelTime</title>
+  <meta name="description"
+    content="Rezervo fushë padeli online: zgjidh fushën, ditën dhe orën dhe merr konfirmimin menjëherë.">
+  <meta name="keywords" content="padel, fusha padeli, rezervim, PadelTime, sport">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Rezervo fushën — PadelTime">
+  <meta property="og:description"
+    content="Rezervo fushë padeli online: zgjidh fushën, ditën dhe orën dhe merr konfirmimin menjëherë.">
+  <meta property="og:image" content="images/padellogo.png">
+  <link rel="icon" href="images/padellogo.png">
+  <link rel="apple-touch-icon" href="images/padellogo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="page">
+    <header class="site-header">
+      <nav class="nav" aria-label="Navigimi kryesor">
+        <a class="brand" href="index.html" aria-label="PadelTime — Kryefaqja">
+          <img class="brand__logo" src="images/padellogo.png" alt="" width="40" height="40">
+          <span class="wordmark wordmark--nav"><span class="wordmark__a">PADEL</span><span
+              class="wordmark__b">TIME</span></span>
+        </a>
+        <ul class="nav__links">
+          <li><a class="nav__link" href="index.html">Kryefaqja</a></li>
+          <li><a class="nav__link" href="fushat.html">Fushat</a></li>
+          <li><a class="nav__link" href="cmimet.html">Çmimet</a></li>
+          <li><a class="nav__link" href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a class="nav__cta" href="rezervo.html">Rezervo tani <svg class="icon" xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg></a>
+          <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu"
+            aria-label="Hap menunë">
+            <svg class="icon icon--5 icon-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg><svg class="icon icon--5 icon-clo*****mlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+      <div id="mobile-menu" class="mobile-menu" hidden>
+        <ul class="mobile-menu__list">
+          <li><a class="mobile-menu__link" href="index.html">Kryefaqja<span class="mobile-menu__num">01</span></a></li>
+          <li><a class="mobile-menu__link" href="fushat.html">Fushat<span class="mobile-menu__num">02</span></a></li>
+          <li><a class="mobile-menu__link" href="cmimet.html">Çmimet<span class="mobile-menu__num">03</span></a></li>
+          <li><a class="mobile-menu__link" href="kontakt.html">Kontakt<span class="mobile-menu__num">04</span></a></li>
+        </ul>
+        <div class="mobile-menu__cta-wrap">
+          <a class="mobile-menu__cta" href="rezervo.html">Rezervo tani <svg class="icon"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg></a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="book-wrap">
+        <header class="book-head animate-rise">
+          <p class="eyebrow">PadelTime · Rezervime online</p>
+          <h1>Rezervo fushën</h1>
+          <p>Zgjidh fushën, ditën dhe orën — konfirmimi vjen menjëherë, pa telefonata.</p>
+        </header>
+
+        <section id="book-done" class="done animate-rise" aria-live="polite" hidden>
+          <p class="eyebrow">Rezervimi u konfirmua</p>
+          <p id="done-code" class="done__code"></p>
+          <dl id="done-list" class="done__list"></dl>
+          <button type="button" id="book-reset" class="btn-primary">Rezervim i ri</button>
+        </section>
+
+        <form id="book-form" class="book-form" novalidate>
+          <div class="book-main animate-rise delay-80">
+            <fieldset class="group">
+              <legend>1 · Fusha</legend>
+              <div id="court-options" class="court-options"></div>
+              <p id="court-err" class="field-error" hidden></p>
+            </fieldset>
+
+            <fieldset class="group">
+              <legend>2 · Dita</legend>
+              <div id="day-options" class="days"></div>
+            </fieldset>
+
+            <fieldset class="group">
+              <legend>3 · Kohëzgjatja</legend>
+              <div id="duration-options" class="durations"></div>
+            </fieldset>
+
+            <fieldset class="group">
+              <legend>4 · Ora e fillimit</legend>
+              <div id="time-options" class="times"></div>
+              <p id="time-err" class="field-error" hidden></p>
+            </fieldset>
+
+            <fieldset class="group">
+              <legend>5 · Raketa me qira</legend>
+              <div class="rent">
+                <img src="images/racket.png" alt="Raketë padeli" width="120" height="120">
+                <div>
+                  <p id="rent-price" class="rent__price" aria-live="polite"></p>
+                  <div id="racket-options" class="rent__options"></div>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="details-grid">
+              <div class="span-2 field">
+                <label for="name">Emri i plotë</label>
+                <input id="name" class="control" type="text" placeholder="Emri dhe mbiemri" autocomplete="name"
+                  aria-invalid="false">
+                <p id="name-err" class="field-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" class="control" type="email" placeholder="emri@shembull.com" autocomplete="email"
+                  aria-invalid="false">
+                <p id="email-err" class="field-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="phone">Telefoni</label>
+                <input id="phone" class="control" type="tel" placeholder="Numri yt i telefonit" autocomplete="tel"
+                  aria-invalid="false">
+                <p id="phone-err" class="field-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="players">Numri i lojtarëve</label>
+                <select id="players" class="control">
+                  <option value="2">2 lojtarë (single)</option>
+                  <option value="4" selected>4 lojtarë (dyshe)</option>
+                </select>
+              </div>
+              <div class="span-2 field">
+                <label for="note">Shënim (opsional) <span id="note-count" class="counter">0/200</span></label>
+                <textarea id="note" class="control" rows="3" placeholder="Raketa me qira, trajner, etj."
+                  aria-invalid="false"></textarea>
+                <p id="note-err" class="field-error" hidden></p>
+              </div>
+              <div class="span-2">
+                <label for="rules" class="rules">
+                  <input id="rules" type="checkbox" aria-invalid="false">
+                  Pranoj rregullat e qendrës dhe politikën e anulimit (falas deri 24 orë përpara).
+                </label>
+                <p id="rules-err" class="field-error" hidden></p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="summary-wrap animate-rise delay-160">
+            <div class="summary">
+              <p class="eyebrow">Përmbledhje</p>
+              <dl id="summary-rows"></dl>
+              <div class="summary__total">
+                <span>Totali</span>
+                <span id="summary-total">€0.00</span>
+              </div>
+              <p id="summary-per" class="summary__per"></p>
+              <button type="submit" class="summary__submit">Konfirmo rezervimin</button>
+            </div>
+          </aside>
+        </form>
+
+        <section id="bookings" class="bookings" hidden>
+          <h2>Rezervimet e tua</h2>
+          <ul id="bookings-list"></ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__grid">
+          <div class="site-footer__brand">
+            <span class="wordmark wordmark--light wordmark--footer"><span class="wordmark__a">PADEL</span><span
+                class="wordmark__b">TIME</span></span>
+            <p class="site-footer__tagline">Luaj më shumë, prit më pak.</p>
+          </div>
+          <div class="site-footer__cols">
+            <div>
+              <h2 class="site-footer__title">Navigimi</h2>
+              <ul class="site-footer__links">
+                <li><a class="site-footer__link" href="index.html">Kryefaqja</a></li>
+                <li><a class="site-footer__link" href="fushat.html">Fushat</a></li>
+                <li><a class="site-footer__link" href="cmimet.html">Çmimet</a></li>
+                <li><a class="site-footer__link" href="kontakt.html">Kontakt</a></li>
+                <li><a class="site-footer__link site-footer__link--strong" href="rezervo.html">Rezervo tani →</a></li>
+              </ul>
+            </div>
+            <div>
+              <h2 class="site-footer__title">Orari</h2>
+              <p class="site-footer__text">E hënë–E diel</p>
+              <p class="site-footer__hours">08:00–23:00</p>
+            </div>
+            <div>
+              <h2 class="site-footer__title">Kontakt</h2>
+              <ul class="site-footer__contact">
+                <li>+383 45 428 418</li>
+                <li>info@padeltime.com</li>
+                <li>Prishtinë</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <p>© 2026 PadelTime. Projekt studentor.</p>
+          <span class="site-footer__badge"><span class="site-footer__dot" aria-hidden="true"></span> 2 kundër 2 · 4
+            lojtarë · 1 fushë</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/vendor/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+
+</html>
