@@ -313,8 +313,8 @@ Për përdorim real do të nevojitej një backend, databazë, autentikim i sigur
 Kontributet dhe sugjerimet për përmirësimin e projektit janë të mirëseardhura.
 
 - **Repository owner:** [ArtinLimoni](https://github.com/ArtinLimoni)
-- **Contributor:** [artiahmeti](https://github.com/artiahmeti)
-[arlind5](https://github.com/arlind5)
+- **Contributor:** -[artiahmeti](https://github.com/artiahmeti)
+-[arlind5](https://github.com/arlind5)
 Për të kontribuar:
 
 1. Bëj Fork repository-n.
