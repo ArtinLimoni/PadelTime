@@ -1,10 +1,6 @@
 <div align="center">
 
-<div align="center">
-
-<img src="padeltime-html/images/padellogo.png" width="80" align="absmiddle" alt="PadelTime Logo" /> $\Huge\textsf{\textbf{PADEL}\color{#2F81F7}\textbf{TIME}}$
-
-</div>
+<p align="center"><img src="padeltime-html/images/banner.png" width="600" alt="PadelTime" /></p>
 
 
   ### Luaj më shumë. Prit më pak.
