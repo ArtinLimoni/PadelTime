@@ -1,13 +1,10 @@
 <div align="center">
 
-<p align="center">
-<h1 align="center">
-  <img src="padeltime-html/images/padellogo.png"
-       width="65"
-       valign="middle"
-       alt="PadelTime Logo" />
-  <font color="#F0F6FC">PADEL</font><font color="#2F81F7">TIME</font>
-</h1>
+<div align="center">
+
+<img src="padeltime-html/images/padellogo.png" width="100" align="middle" alt="PadelTime Logo" /> $\Huge\textsf{\textbf{PADEL}\color{#2F81F7}\textbf{TIME}}$
+
+</div>
 
 <hr />
 
